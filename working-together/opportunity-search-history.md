@@ -69,23 +69,23 @@ User-reported application status, confirmed 2026-11-06:
 
 ## find-job-opportunities
 
-Last run: 2026-11-25T15:11:34+01:00.
-Coverage: Partial, Station F only. Screened both pages of 24 employment results.
-Two leads shown from the initial pass, neither with confirmed English-only
-compatibility. No other sources searched.
+Last run: 2026-11-30 (exact run time not recorded).
+Coverage: Partial. Screened both Station F result pages and sampled LinkedIn,
+Welcome to the Jungle, EURAXESS, HelloWork, and employer sites. Read at least
+25 full listings and inspected the application forms for the five vacancies shown.
 
 | Shown at | Opportunity | Canonical URL or stable ID |
 | --- | --- | --- |
+| 2026-11-30 (exact report time not recorded) | Joko - Product Manager, Juno | https://jobs.ashbyhq.com/joko/a2fc393a-56c4-4d9e-825e-ab63f6bfa1fc |
+| 2026-11-30 (exact report time not recorded) | BeReal - AI Product Builder | https://jobs.ashbyhq.com/bereal/4a852142-75e2-4f19-b0ca-f57b3e5ac01b |
+| 2026-11-30 (exact report time not recorded) | Alan - Fullstack Software Engineer, Mo Companion | https://jobs.ashbyhq.com/alan/eecbe61b-ca24-4251-a0dc-f52ee7969e28 |
+| 2026-11-30 (exact report time not recorded) | H Company - Senior Full Stack Engineer | https://jobs.ashbyhq.com/hcompany/c14ed750-6561-4daa-b75d-7a9bfb1d88f9 |
+| 2026-11-30 (exact report time not recorded) | Dashlane - Senior Software Engineer, Web | https://job-boards.greenhouse.io/dashlane/jobs/8366806 |
 | 2026-11-25T15:11:34+01:00 | Mayday - Software Engineer, AI Product | https://jobs.stationf.co/companies/mayday/jobs/technical-support-specialist_paris_MAYDA_a5xM747 |
 | 2026-11-25T15:11:34+01:00 | Craft AI - DevOps Engineer | https://jobs.stationf.co/companies/craft-ai/jobs/devops-engineer-h-f_paris |
 | 2026-11-20 (exact report time not recorded) | Alan - Fullstack Software Engineer, Agentic Platform | https://jobs.ashbyhq.com/Alan/3b78382c-b243-46c1-a22e-a67850b21821 |
 | 2026-11-20 (exact report time not recorded) | Tsuga - Senior Product Manager | https://jobs.gem.com/tsuga/am9icG9zdDow7m3Oit8ySIykqKUZe2XZ |
 | 2026-11-20 (exact report time not recorded) | Inria ARAMIS - Research Engineer, Medical Foundation Model Alignment | https://recrutement.inria.fr/public/classic/en/offres/2026-10648 |
-| 2026-11-16 (exact time not recorded) | Armature - Founding Engineer, Applied AI Research | https://www.ycombinator.com/companies/armature/jobs/Coplfpy-founding-engineer-applied-ai-research |
-| 2026-11-16 (exact time not recorded) | Modash - Senior Software Engineer, Data Search | https://apply.workable.com/modash/j/5761CCE8F8/ |
-| 2026-11-16 (exact time not recorded) | Mozza - Tech Builder, AI Software Engineer | https://www.welcometothejungle.com/fr/companies/mozza-1/jobs/tech-lead-full-stack-genai_paris_MOZZA_RKxoxVo |
-| 2026-11-12 (exact time not recorded) | Akur8 - Product Engineer | https://jobs.ashbyhq.com/akur8/bd289e12-03cd-4fc2-96ec-698adc490b3a |
-| 2026-11-12 (exact time not recorded) | Cozycozy - AI Product Builder | https://jobs.cozycozy.com/o/ai-product-builder |
 
 ## find-engagement-opportunities
 

@@ -10,24 +10,33 @@ job-search preferences, not permanent constraints on every kind of work.
 - Full-time employment is the default and a good outcome. Part-time is also
   welcome when the role fits. Do not prioritize part-time over full-time or
   treat full-time hours as a downside.
-- Prefer CDI, but CDD is also acceptable, including research and postdoc roles.
+- Prefer CDI, but CDD is also acceptable, including for industry research.
 - Paris in-person or hybrid work is acceptable. Remote work is acceptable when
   the employer permits working from Paris, France. No regular office attendance
   outside Paris. Do not silently expand the search to other locations or assume
   that an Ile-de-France label establishes a suitable office location.
-- Seek technical product management, software engineering, R&D, researcher,
-  postdoc, and research-adjacent positions. Data engineering, open data, data
-  science, and AI-related work are also exciting directions.
-- Prefer research-adjacent work in industry over academic employment, in part
-  because academic pay is often lower. Keep academic research engineering and
-  postdocs in scope, but rank comparable industry roles higher and surface
-  published pay. Do not infer a salary floor.
+- Seek technical product management, software engineering, industry research and
+  R&D, data engineering, open data, data science, and applied AI.
+- Give highest priority to roles that combine deciding what to build with
+  hands-on implementation and measuring what works. AI product builder and
+  product engineer roles are good examples when both responsibilities are real.
+  Prefer roles with meaningful backend or full-stack work. Keep frontend-heavy
+  roles eligible, but rank comparable roles with broader scope higher.
+- Rank substantive, well-compensated industry research highly when it fits
+  Philip's research profile. Look for software engineering, collaborative data
+  engineering, open data, research tooling, or applied AI evaluation. Industry
+  labs such as Mistral, Anthropic, and Microsoft are examples, not a shortlist
+  or a substitute for topic fit. Do not recommend specialist ML research such
+  as model training without matching experience. Surface published pay without
+  inferring a salary floor.
+- Exclude academic employment, including academic research software engineering
+  and postdocs. Skip EURAXESS in the standard search.
 - Give extra weight to work with data and data-driven products. Philip is
   particularly interested in turning data exploration into useful product
   features, not only maintaining data infrastructure.
-- Inria is a particularly attractive employer. Keep suitable Inria research
-  engineering and related roles in the search, subject to the same checks for
-  hands-on fit and the preference for industry.
+- Prefer smaller, faster-moving companies over larger enterprise product
+  settings when the roles are otherwise comparable. Senior engineering roles at
+  larger companies remain eligible.
 - Target intermediate and more experienced roles appropriate to Philip's
   professional background. Assess research roles by their responsibilities and
   eligibility, not by industry seniority labels alone.
@@ -135,6 +144,14 @@ job-search preferences, not permanent constraints on every kind of work.
   - [Pennylane - Senior Product Manager, AI Studio Builder](https://jobs.ashbyhq.com/pennylane/c76653dc-805a-4406-9022-bb589bf3972c)
   - [Kpler - Engineer II, AI Enablement](https://jobs.lever.co/kpler/e914f4a8-2a6a-41d1-9c0a-51fdd23a5e75)
   - [Scaleway - Product Manager, AI Inference](https://jobs.lever.co/scaleway/a00c86ba-e7b1-4e46-a023-d98d89ca3eb2)
+- On 30 November 2026, Philip confirmed applying to the following four roles
+  and believes he also applied to Dashlane. Do not recommend these vacancies
+  again unless he asks to revisit them:
+  - [BeReal - AI Product Builder](https://jobs.ashbyhq.com/bereal/4a852142-75e2-4f19-b0ca-f57b3e5ac01b)
+  - [Joko - Product Manager, Juno](https://jobs.ashbyhq.com/joko/a2fc393a-56c4-4d9e-825e-ab63f6bfa1fc)
+  - [Alan - Fullstack Software Engineer, Mo Companion](https://jobs.ashbyhq.com/alan/eecbe61b-ca24-4251-a0dc-f52ee7969e28)
+  - [H Company - Senior Full Stack Engineer](https://jobs.ashbyhq.com/hcompany/c14ed750-6561-4daa-b75d-7a9bfb1d88f9)
+  - [Dashlane - Senior Software Engineer, Web](https://job-boards.greenhouse.io/dashlane/jobs/8366806)
 
 ## Application Drafts and Cover Letters
 
@@ -235,9 +252,6 @@ job-search preferences, not permanent constraints on every kind of work.
 - Pause for manual login when authentication blocks searching or reading full
   vacancies. If only an application form requires login and the full vacancy is
   readable, flag the uninspected questions and continue without requesting login.
-- Philip does not have an Inria recruitment account. Public Inria vacancies can
-  still be assessed and recommended. Skip its login-gated application questions;
-  do not treat the absent account as a search blocker or ask him to create one.
 - Keep personal employment criteria separate from
   [agency engagement criteria](business-development.md). Do not inherit agency
   engagement signals or agency-specific interview exclusions.
@@ -248,12 +262,3 @@ job-search preferences, not permanent constraints on every kind of work.
   that bounded record, not application histories or a search-run archive.
   Follow `agent-memory` for candidate and confirmed learnings
   when feedback provides meaningful new guidance.
-
-## Candidate Learnings
-
-- Tentative: AI-native product engineering roles that combine problem definition,
-  hands-on implementation, and critical evaluation of coding-agent output may
-  be especially attractive. Scope: personal engineering/product searches.
-  Support: positive feedback on separate roles combining these responsibilities.
-  Keep the established role tracks; the feedback does not establish which of
-  these responsibilities drives the preference.
