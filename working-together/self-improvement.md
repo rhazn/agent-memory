@@ -65,3 +65,8 @@ work. Pi and Agent Box sessions were out of scope.
   the input without answering. Philip wanted a direct answer before treating
   the comment as an implementation request.
   2026-11-27T20:04:29+01:00, OpenCode, `ses_de224be20ffeoCfkZw722suYkf`.
+- **Pause after the first phase of a multi-commit plan.** The agent proposed
+  separate phases for incident detail pages and notification links, then did
+  both after "go". Philip meant to approve implementation of the first phase
+  only and wanted to review it before the agent continued.
+  2026-12-01T10:38:54+01:00, OpenCode, `ses_dcf14a5eeffeg7G3FDJOQ02fIW`.
