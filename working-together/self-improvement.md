@@ -78,3 +78,9 @@ work. Pi and Agent Box sessions were out of scope.
   what exists and how it works now, without recounting the work or the steps
   that produced it.
   2026-12-01T14:54:12+01:00, OpenCode, `ses_dce3e6548ffeN0f4URQLXhadhy`.
+- **Ask before adding valid terms to the prose-lint vocabulary.** A README
+  disabled Vale spelling for a section because Vale flagged one proper name.
+  Philip wants the agent to ask to add legitimate terms to the vocabulary and
+  avoid broad exemptions, especially file-wide rules. Discuss whether this
+  belongs in prose-linting guidance, writing guidance, or both.
+  2026-12-01T15:04:27+01:00, OpenCode, `ses_dce3e6548ffeN0f4URQLXhadhy`.
