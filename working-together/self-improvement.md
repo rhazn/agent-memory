@@ -70,3 +70,11 @@ work. Pi and Agent Box sessions were out of scope.
   both after "go". Philip meant to approve implementation of the first phase
   only and wanted to review it before the agent continued.
   2026-12-01T10:38:54+01:00, OpenCode, `ses_dcf14a5eeffeg7G3FDJOQ02fIW`.
+- **Documentation describes facts rather than giving instructions.** A README
+  stated license obligations as orders to future readers. Philip wanted the
+  documentation to state the applicable terms and attribution as facts.
+  2026-12-01T14:54:12+01:00, OpenCode, `ses_dce3e6548ffeN0f4URQLXhadhy`.
+- **Documentation describes the final state.** Philip wanted the text to explain
+  what exists and how it works now, without recounting the work or the steps
+  that produced it.
+  2026-12-01T14:54:12+01:00, OpenCode, `ses_dce3e6548ffeN0f4URQLXhadhy`.
