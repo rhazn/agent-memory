@@ -84,3 +84,9 @@ work. Pi and Agent Box sessions were out of scope.
   avoid broad exemptions, especially file-wide rules. Discuss whether this
   belongs in prose-linting guidance, writing guidance, or both.
   2026-12-01T15:04:27+01:00, OpenCode, `ses_dce3e6548ffeN0f4URQLXhadhy`.
+- **Distinguish project guidance from personal memory.** The agent saved a
+  Conjugation Invocation vocabulary convention in shared coding memory.
+  Philip meant it for that project only. Prefer the project's `AGENTS.md` or
+  equivalent; if personal memory is appropriate, use a linked, explicitly
+  project-specific entry.
+  2026-12-03T09:19:56Z, OpenCode, `ses_dc4d2134effeUkfY6Q8JtDDlCV`.
