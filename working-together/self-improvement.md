@@ -65,6 +65,19 @@ work. Pi and Agent Box sessions were out of scope.
   the input without answering. Philip wanted a direct answer before treating
   the comment as an implementation request.
   2026-11-27T20:04:29+01:00, OpenCode, `ses_de224be20ffeoCfkZw722suYkf`.
+- **Require explicit approval for Git actions.** The agent read "one commit" as
+  permission to commit the port and later removed that commit at Philip's request.
+  Philip meant to prepare one coherent change for him to review and commit.
+  Committing is a separate step after review, even when Philip explicitly asks
+  the agent to do it. Pushing and other Git actions also need explicit approval.
+  2026-12-01T10:08:19+01:00, OpenCode, `ses_dcf3a31aeffeuoqybXDUGZGavR`.
+- **Review why the TypeScript port ignored code organization guidance.** The
+  port introduced `workflows.test.ts`, grouped distinct operations in
+  `incident-activities.ts`, and folded named lifecycle steps into one loop.
+  The existing Python implementation and shared examples already showed how
+  to split and name files and functions by responsibility. Find out why
+  that guidance did not shape the first pass.
+  2026-12-01T10:15:53+01:00, OpenCode, `ses_dcf3a31aeffeuoqybXDUGZGavR`.
 - **Pause after the first phase of a multi-commit plan.** The agent proposed
   separate phases for incident detail pages and notification links, then did
   both after "go". Philip meant to approve implementation of the first phase
@@ -90,6 +103,13 @@ work. Pi and Agent Box sessions were out of scope.
   equivalent; if personal memory is appropriate, use a linked, explicitly
   project-specific entry.
   2026-12-03T09:19:56Z, OpenCode, `ses_dc4d2134effeUkfY6Q8JtDDlCV`.
+- **Require explicit approval before interacting with external services.**
+  During a deployment walkthrough, the agent accessed GitHub and the production
+  host, then interpreted "you do the rest" after local edits as approval to push
+  a branch and open a PR. Philip wants external services such as GitHub and
+  production hosts off-limits by default, including read-only access, unless he
+  explicitly approves the interaction.
+  2026-12-03T14:26:08Z, OpenCode, `ses_dc3c387c1ffeTjIjBIxN1Ll3FU`.
 - **Repository glossary.** Discuss adapting Matt Pollock's glossary skill
   into a default practice for setting up new repositories and working in
   existing ones. A `Glossary.md` should make new or changed concepts easy to
