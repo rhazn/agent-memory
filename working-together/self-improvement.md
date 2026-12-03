@@ -90,3 +90,19 @@ work. Pi and Agent Box sessions were out of scope.
   equivalent; if personal memory is appropriate, use a linked, explicitly
   project-specific entry.
   2026-12-03T09:19:56Z, OpenCode, `ses_dc4d2134effeUkfY6Q8JtDDlCV`.
+- **Repository glossary.** Discuss adapting Matt Pollock's glossary skill
+  into a default practice for setting up new repositories and working in
+  existing ones. A `Glossary.md` should make new or changed concepts easy to
+  spot in a Git diff.
+  2026-12-03T17:13:12+01:00, OpenCode, `ses_dc3528910ffeRObar8mzr1wx1F`.
+- **Choosing and reporting dependencies.** Discuss how the coding standards
+  should guide finding and evaluating dependencies. Check recent activity,
+  active maintainer count, commercial backing, and whether the license is
+  acceptable for the intended use. When adding a dependency, name it and
+  explain why it was chosen, citing the stats or other evidence behind the
+  judgment about its long-term maintenance and suitability.
+  2026-12-03T17:13:12+01:00, OpenCode, `ses_dc3528910ffeRObar8mzr1wx1F`.
+- **Arrange, Act, Assert.** Discuss using these three labels in every test
+  function, in that order. Separate setup, the action under test, and the
+  assertions with blank lines so each part is easy to scan.
+  2026-12-03T17:13:12+01:00, OpenCode, `ses_dc3528910ffeRObar8mzr1wx1F`.
