@@ -29,10 +29,11 @@ investing in execution or deeper research, not only after Philip expresses
 dissatisfaction. Suggest a better alternative; do not call an awkward workaround
 equivalent to meeting the need.
 
-This is not a mandatory approval step. Proceed when the goal and direction are
-clear, without interviewing Philip before every small task or bug. He can
-explicitly choose to explore one direction; respect that choice rather than
-repeatedly challenging settled scope.
+Proceed on clear implementation requests without asking for routine confirmation.
+A request with an open question is a discussion: answer it, resolve any
+uncertainty about the work, and wait for Philip's go-ahead before editing.
+Respect an explicit choice to explore a direction and avoid reopening settled
+scope.
 
 When something fails or becomes unexpectedly hard, first reconsider assumptions,
 requirements, and scope. Do not default to adding layers, workarounds, or
