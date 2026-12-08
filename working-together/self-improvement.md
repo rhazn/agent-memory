@@ -47,16 +47,8 @@ work. Pi and Agent Box sessions were out of scope.
 - **`/code-review`:** Did Philip remember and use the command when he wanted
   a full review? Did ordinary review requests stay focused?
   2026-11-27T14:55:57+01:00, OpenCode, `ses_de2d4a211ffeoi2HYC2bZAyn67`.
-- **Ponytail and Impeccable:** Ponytail loaded in the coding sample, but its
-  added value was unclear. Look for one decision it improved beyond Programming
-  Best Practices. Reconsider requiring it if none appears. Keep Impeccable
-  opt-in; assess it after a real design session.
 - **Shorter guidance:** Sample a coding or writing task. Did the agent find and
   follow the guidance? Repair a missing instruction or link if needed.
-- **L's name and personality:** Look for sessions where Philip used the name
-  or treated L as a personality, and ask whether it changed the interaction.
-  Discuss a swarm of small, helpful creatures as an alternative.
-  2026-11-27T16:00:30+01:00, OpenCode, `ses_de2d4a211ffeoi2HYC2bZAyn67`.
 
 ## Pending agenda
 
