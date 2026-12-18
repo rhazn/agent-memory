@@ -51,3 +51,11 @@ fell in the window. Agent Box was not sampled.
 - **`/code-review`:** Did Philip remember and use the command when he wanted
   a full review? Did ordinary review requests stay focused?
   2026-11-27T14:55:57+01:00, OpenCode, `ses_de2d4a211ffeoi2HYC2bZAyn67`.
+
+## Pending agenda
+
+- **Python file structure:** Blog Tok again grouped multiple classes in
+  `api/models.py` and `api/worker.py`. Philip expects a `models/` package with
+  one file per model class. Should linting enforce this structure given the
+  repeated failures of written guidance alone?
+  2026-12-18T10:07:44+01:00, OpenCode, `ses_d779fd4b4ffekBos3CA1MCQK5G`.
