@@ -59,3 +59,8 @@ fell in the window. Agent Box was not sampled.
   one file per model class. Should linting enforce this structure given the
   repeated failures of written guidance alone?
   2026-12-18T10:07:44+01:00, OpenCode, `ses_d779fd4b4ffekBos3CA1MCQK5G`.
+- **Task selection:** Asked what was next for Blog Tok v1, the agent loaded
+  project-management but relied on repository guides and missed a pending
+  review blocking the next card. How can agents consistently check t'inquiete
+  pas first for process, tasks and priorities?
+  2026-12-20T12:46:53+01:00, OpenCode, `ses_d6cba6fd8ffeuOfGfLJjG0NAZS`.
