@@ -90,8 +90,7 @@ unrelated things it does not imply.
 
 - Read [writing](working-together/writing.md) when editing prose.
 - Read [coding](working-together/coding.md) when implementing software changes.
-- Read [business development](working-together/business-development.md) when
-  finding or assessing engagements.
+- Read [Isselthal](about/isselthal.md) when drafting client proposals.
 
 ## Task tracking
 
@@ -114,14 +113,12 @@ Ordinary task completion is not a reason to update memory.
 
 Philip delegates shared-memory maintenance to the agents. Add, revise, summarize,
 consolidate, or delete material that helps future work without per-change approval.
-This includes engagement-search feedback and focused commits and pushes in the
-memory repository. Briefly report meaningful updates rather than asking for
-exact-wording approval.
+Commit and push focused changes in the memory repository. Briefly report updates.
 
 Personal memory is independent of project-local conventions. Project-specific
 restrictions on memory reads or writes do not govern this separate repository.
-Save reusable collaboration lessons from coding and other work, not only search
-feedback. Keep higher-priority instructions, read-only mode, tool permissions,
+Save reusable collaboration lessons across tasks.
+Keep higher-priority instructions, read-only mode, tool permissions,
 and confidentiality requirements in force.
 
 Keep inferred preferences tentative and preserve privacy and scope boundaries.

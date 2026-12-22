@@ -17,3 +17,20 @@
 Consult the relevant public references before making experience-specific claims.
 For user-confirmed work not yet published, read [applied AI projects](ai-projects.md),
 including the laboratory-report extraction product and its reported time savings.
+
+## Client proposals
+
+Philip likes working directly with founders and small teams on a defined piece
+of a product. Describe what Isselthal can deliver and how the client benefits.
+Explain how Philip and Georg share working software regularly and adjust the
+plan with the client as they learn.
+
+Write in Philip's voice. Use "I" for his experience and "we" for work he and
+Georg deliver together. Use plain names without academic titles. Emphasize
+hands-on delivery and mention research credentials when they matter to the client.
+
+Check the current website for comparable projects. Give one or two examples,
+each with a sentence or two about the customer's business and what the team
+delivered. Link only to https://isselthal.com in the proposal. Ask about
+ambiguities that would change the offer. Close with a personal invitation to
+discuss the project on a call and sign as Philip Heltweg. Use plain text.

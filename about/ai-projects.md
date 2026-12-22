@@ -1,7 +1,6 @@
 # Applied AI projects
 
-User-confirmed project evidence for job assessments, application answers, and
-company background. Read alongside the current CV. These details were supplied
+Read these project examples alongside the current CV. These details were supplied
 by Philip on 12 November 2026 and are not yet published on the website. Do not
 identify the client or invent implementation details, adoption figures, or model
 benchmarks.
