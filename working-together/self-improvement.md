@@ -54,6 +54,10 @@ fell in the window. Agent Box was not sampled.
 
 ## Pending agenda
 
+- 2026-12-30 16:06:21 +0100, OpenCode, `ses_d38912e6affeGcgES8Bf3kGLTa`:
+  Why do agents read Unslop so often? Philip saw repeated reads during a
+  MacBook Nix cleanup where no writing guidance was needed.
+
 - **Python file structure:** Blog Tok again grouped multiple classes in
   `api/models.py` and `api/worker.py`. Philip expects a `models/` package with
   one file per model class. Should linting enforce this structure given the
