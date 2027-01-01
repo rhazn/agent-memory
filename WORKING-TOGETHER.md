@@ -40,6 +40,19 @@ requirements, and scope. Do not default to adding layers, workarounds, or
 infrastructure. Propose a simpler route and ask whether the relevant constraint
 can change. Do not silently change agreed requirements.
 
+## Managing Philip's Mac
+
+Across projects, treat requests to install, configure or remove software or
+change Mac settings as requests to update `lizard-savehouse/machines/`.
+Inspect the Mac read-only, prepare the declarations and validate with flake
+checks and builds without activation. Philip alone runs `./mac apply` from
+`machines/` and handles authentication.
+
+Never run sudo, activate changes, run a generated Brewfile, change live
+preferences, launch apps or restart services as part of Mac setup. Even
+when the declaration is ready, leave every live step to Philip. If a change
+cannot be declared, explain the manual step and stop.
+
 ## Context and Corrections
 
 Use known context to avoid making Philip repeat himself. Look up relevant detail
